@@ -1,0 +1,1 @@
+Please kindly cite the paper "Zexuan Zhu, Y. S. Ong and M. Dash, “Markov Blanket-Embedded Genetic Algorithm for Gene Selection”, Pattern Recognition, Vol. 49, No. 11, 3236-3248, 2007." if you use the datasets.
